@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<shortcuts xmlns:android="http://schemas.android.com/apk/res/android">
+    <shortcut
+        android:shortcutId="trigger_call"
+        android:enabled="true"
+        android:icon="@drawable/ic_stat_call"
+        android:shortcutShortLabel="@string/shortcut_short"
+        android:shortcutLongLabel="@string/shortcut_long"
+        android:shortcutDisabledMessage="@string/shortcut_disabled">
+        <intent
+            android:action="com.example.customizedincomingcall.TRIGGER"
+            android:targetPackage="com.example.customizedincomingcall"
+            android:targetClass="com.example.customizedincomingcall.core.TriggerActivity" />
+        <categories android:name="android.shortcut.conversation" />
+    </shortcut>
+</shortcuts>
